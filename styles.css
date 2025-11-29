@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap");
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:"Poppins",sans-serif;
+    background:linear-gradient(170deg,#ff9ebe,#ff7ea4,#ff587e);
+    background-attachment:fixed;
+    color:#fff7f8;
+    padding-bottom:160px;
+    overflow-x:hidden;
+}
+
+/* DECORATION */
+body::before{
+    content:"";
+    position:fixed;
+    width:400px;
+    height:400px;
+    background:url("../img/candy.png");
+    background-size:contain;
+    opacity:0.12;
+    top:-80px;
+    right:-40px;
+}
+
+/* HEADER TITLE */
+h1{
+    font-family:"Playfair Display",serif;
+    color:#fff5fb;
+    font-size:3rem;
+    text-align:center;
+    padding:40px 0 10px;
+    text-shadow:3px 3px 0 #ff3c84;
+}
+
+/* SECTION TITLES */
+h2{
+    color:#ffdfed;
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:1.4rem;
+    margin-bottom:17px;
+    border-left:6px solid #ffb7d8;
+    padding-left:15px;
+}
+
+/* SUBHEADERS */
+h3{
+    color:#ffe3f1;
+    margin:12px 0;
+    padding-left:15px;
+    font-weight:600;
+}
+
+/* CARDS */
+.section-box{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:25px;
+    border-radius:20px;
+    margin:30px 20px;
+    border:1px solid rgba(255,255,255,0.25);
+    box-shadow:0 6px 20px rgba(0,0,0,0.2);
+    animation:fadeIn 0.6s ease;
+    transition:0.3s;
+}
+.section-box:hover{
+    transform:translateY(-3px);
+}
+
+/* BEST SELLER GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    padding:10px;
+}
+
+.item-card{
+    background:rgba(255,255,255,0.25);
+    border-radius:16px;
+    padding:18px;
+    text-align:center;
+    font-weight:600;
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    transition:0.35s;
+}
+
+.item-card:hover{
+    transform:scale(1.07) rotate(1deg);
+    background:rgba(255,255,255,0.38);
+}
+
+/* PRICES */
+.price{
+    margin-top:5px;
+    color:#fff0c9;
+    font-weight:700;
+    font-size:1.1rem;
+}
+
+/* TEXT */
+p{
+    padding:6px 20px;
+    font-size:1rem;
+}
+
+/* LIST */
+ul{
+    padding:10px 50px;
+}
+li{
+    padding:6px 0;
+    font-size:1rem;
+}
+
+/* HR */
+hr{
+    border:none;
+    border-top:2px solid #ffffff40;
+    margin:28px 0;
+}
+
+/* NAVBAR */
+nav{
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(8px);
+    padding:12px 25px;
+    border-bottom:1px solid #ffffff33;
+    display:flex;
+    gap:18px;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+nav a{
+    color:#fff0f4;
+    text-decoration:none;
+    font-weight:600;
+    font-size:0.95rem;
+    padding:8px 15px;
+    border-radius:10px;
+    transition:0.25s;
+}
+
+nav a:hover{
+    background:#ffffff40;
+}
+
+/* FOOTER */
+footer{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    text-align:center;
+    font-size:1rem;
+    color:#fff1f8;
+    border-top:1px solid #ffffff33;
+    width:100%;
+    margin-top:50px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(10px);}
+    to{opacity:1; transform:translateY(0);}
+}
